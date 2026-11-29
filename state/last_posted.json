@@ -1,38 +1,38 @@
 {
-  "posted_on": "2026-11-28",
-  "posted_at": "2026-11-28T10:38+01:00",
+  "posted_on": "2026-11-29",
+  "posted_at": "2026-11-29T10:40+01:00",
   "signature": {
     "missions": [
       {
         "mission": "The Pentagon",
-        "drop": "Refactor",
+        "drop": "China Light Industries",
         "type": ""
       },
       {
         "mission": "DARPA Research Labs",
-        "drop": "Eclipse Protocol",
+        "drop": "Shotgun",
         "type": ""
       },
       {
         "mission": "District Union Arena",
-        "drop": "Sokolov Concern",
+        "drop": "Palisade Steelworks",
         "type": ""
       },
       {
         "mission": "Roosevelt Island",
-        "drop": "Hotshot",
+        "drop": "Tipping Scales",
         "type": ""
       },
       {
         "mission": "Space Administration HQ",
-        "drop": "Petrov Defense Group",
+        "drop": "Heartbreaker",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Masks"
+        "item": "Chest Pieces"
       },
       {
         "cache": "Prototype Weapon Cache",
