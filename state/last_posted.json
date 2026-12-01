@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-11-30",
-  "posted_at": "2026-11-30T10:31+01:00",
+  "posted_on": "2026-12-01",
+  "posted_at": "2026-12-01T11:39+01:00",
   "signature": {
     "missions": [
       {
-        "mission": "The Pentagon",
-        "drop": "Ongoing Directive",
-        "type": ""
-      },
-      {
-        "mission": "DARPA Research Labs",
-        "drop": "Hard Wired",
-        "type": ""
-      },
-      {
-        "mission": "District Union Arena",
-        "drop": "Ceska Vyroba S.R.O.",
+        "mission": "Wall Street",
+        "drop": "Urban Lookout",
         "type": ""
       },
       {
         "mission": "Roosevelt Island",
-        "drop": "Gila Guard",
+        "drop": "Electrique",
         "type": ""
       },
       {
-        "mission": "Space Administration HQ",
-        "drop": "Mask",
+        "mission": "DCD Headquarters",
+        "drop": "Umbra Initiative",
+        "type": ""
+      },
+      {
+        "mission": "Air & Space Museum",
+        "drop": "Ongoing Directive",
+        "type": ""
+      },
+      {
+        "mission": "District Union Arena",
+        "drop": "Field General",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Masks"
+        "item": "Kneepads"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Rifles"
+        "item": "Assault Rifles"
       }
     ]
   }
