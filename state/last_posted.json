@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-02",
-  "posted_at": "2026-12-02T11:31+01:00",
+  "posted_on": "2026-12-03",
+  "posted_at": "2026-12-03T11:42+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Wall Street",
-        "drop": "Ortiz Exuro",
+        "drop": "Ongoing Directive",
         "type": ""
       },
       {
         "mission": "Roosevelt Island",
-        "drop": "Palisade Steelworks",
+        "drop": "Lengmo",
         "type": ""
       },
       {
         "mission": "DCD Headquarters",
-        "drop": "Airaldi Holdings",
+        "drop": "Tipping Scales",
         "type": ""
       },
       {
         "mission": "Air & Space Museum",
-        "drop": "Virtuoso",
+        "drop": "Shotgun",
         "type": ""
       },
       {
         "mission": "District Union Arena",
-        "drop": "Shotgun",
+        "drop": "Grupo Sombra S.A.",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Gloves"
+        "item": "Chest Pieces"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "LMGs"
+        "item": "Rifles"
       }
     ]
   }
