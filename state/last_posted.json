@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-03",
-  "posted_at": "2026-12-03T11:42+01:00",
+  "posted_on": "2026-12-04",
+  "posted_at": "2026-12-04T10:08+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Wall Street",
-        "drop": "Ongoing Directive",
+        "drop": "Airaldi Holdings",
         "type": ""
       },
       {
         "mission": "Roosevelt Island",
-        "drop": "Lengmo",
+        "drop": "Petrov Defense Group",
         "type": ""
       },
       {
         "mission": "DCD Headquarters",
-        "drop": "Tipping Scales",
+        "drop": "Ember Engine",
         "type": ""
       },
       {
         "mission": "Air & Space Museum",
-        "drop": "Shotgun",
+        "drop": "Shiny Monkey Gear",
         "type": ""
       },
       {
         "mission": "District Union Arena",
-        "drop": "Grupo Sombra S.A.",
+        "drop": "Strikers Battlegear",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Chest Pieces"
+        "item": "Backpacks"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Rifles"
+        "item": "Assault Rifles"
       }
     ]
   }
