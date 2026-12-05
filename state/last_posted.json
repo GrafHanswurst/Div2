@@ -1,38 +1,38 @@
 {
-  "posted_on": "2026-12-04",
-  "posted_at": "2026-12-04T10:08+01:00",
+  "posted_on": "2026-12-05",
+  "posted_at": "2026-12-05T10:40+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Wall Street",
-        "drop": "Airaldi Holdings",
+        "drop": "Kneepad",
         "type": ""
       },
       {
         "mission": "Roosevelt Island",
-        "drop": "Petrov Defense Group",
+        "drop": "Virtuoso",
         "type": ""
       },
       {
         "mission": "DCD Headquarters",
-        "drop": "Ember Engine",
+        "drop": "Petrov Defense Group",
         "type": ""
       },
       {
         "mission": "Air & Space Museum",
-        "drop": "Shiny Monkey Gear",
+        "drop": "Holster",
         "type": ""
       },
       {
         "mission": "District Union Arena",
-        "drop": "Strikers Battlegear",
+        "drop": "Zwiadowka Sp. z o.o",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Backpacks"
+        "item": "Holsters"
       },
       {
         "cache": "Prototype Weapon Cache",
