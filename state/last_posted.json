@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-05",
-  "posted_at": "2026-12-05T10:40+01:00",
+  "posted_on": "2026-12-06",
+  "posted_at": "2026-12-06T10:39+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Wall Street",
-        "drop": "Kneepad",
+        "drop": "China Light Industries",
         "type": ""
       },
       {
         "mission": "Roosevelt Island",
-        "drop": "Virtuoso",
+        "drop": "Skill Mods",
         "type": ""
       },
       {
         "mission": "DCD Headquarters",
-        "drop": "Petrov Defense Group",
+        "drop": "Gear Mods",
         "type": ""
       },
       {
         "mission": "Air & Space Museum",
-        "drop": "Holster",
+        "drop": "Gloves",
         "type": ""
       },
       {
         "mission": "District Union Arena",
-        "drop": "Zwiadowka Sp. z o.o",
+        "drop": "Palisade Steelworks",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Holsters"
+        "item": "Gloves"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Assault Rifles"
+        "item": "Rifles"
       }
     ]
   }
