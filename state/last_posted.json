@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-06",
-  "posted_at": "2026-12-06T10:39+01:00",
+  "posted_on": "2026-12-07",
+  "posted_at": "2026-12-07T10:30+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Wall Street",
-        "drop": "China Light Industries",
+        "drop": "Brazos de Arcabuz",
         "type": ""
       },
       {
         "mission": "Roosevelt Island",
-        "drop": "Skill Mods",
+        "drop": "Petrov Defense Group",
         "type": ""
       },
       {
         "mission": "DCD Headquarters",
-        "drop": "Gear Mods",
+        "drop": "Providence Defense",
         "type": ""
       },
       {
         "mission": "Air & Space Museum",
-        "drop": "Gloves",
+        "drop": "Assault Rifle",
         "type": ""
       },
       {
         "mission": "District Union Arena",
-        "drop": "Palisade Steelworks",
+        "drop": "Hard Wired",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Gloves"
+        "item": "Holsters"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Rifles"
+        "item": "MMRs"
       }
     ]
   }
