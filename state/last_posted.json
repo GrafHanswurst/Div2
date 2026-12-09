@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-08",
-  "posted_at": "2026-12-08T10:04+01:00",
+  "posted_on": "2026-12-09",
+  "posted_at": "2026-12-09T10:54+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Stranded Tanker",
-        "drop": "5.11 Tactical",
+        "drop": "Ortiz Exuro",
         "type": ""
       },
       {
         "mission": "ViewPoint Museum",
-        "drop": "Breaking Point",
+        "drop": "China Light Industries",
         "type": ""
       },
       {
         "mission": "Jefferson Trade Center",
-        "drop": "Cavalier",
+        "drop": "Petrov Defense Group",
         "type": ""
       },
       {
         "mission": "Bank Headquarters",
-        "drop": "Uzina Getica",
+        "drop": "Edelweiss GPz",
         "type": ""
       },
       {
         "mission": "DCD Headquarters",
-        "drop": "Holster",
+        "drop": "Aegis",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Chest Pieces"
+        "item": "Holsters"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Rifles"
+        "item": "Shotguns"
       }
     ]
   }
