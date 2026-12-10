@@ -1,42 +1,50 @@
 {
-  "posted_on": "2026-12-09",
-  "posted_at": "2026-12-09T10:54+01:00",
+  "posted_on": "2026-12-10",
+  "posted_at": "2026-12-10T11:04+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Stranded Tanker",
-        "drop": "Ortiz Exuro",
+        "drop": "Mask",
         "type": ""
       },
       {
         "mission": "ViewPoint Museum",
-        "drop": "China Light Industries",
-        "type": ""
-      },
-      {
-        "mission": "Jefferson Trade Center",
         "drop": "Petrov Defense Group",
         "type": ""
       },
       {
+        "mission": "Jefferson Trade Center",
+        "drop": "Urban Lookout",
+        "type": ""
+      },
+      {
         "mission": "Bank Headquarters",
-        "drop": "Edelweiss GPz",
+        "drop": "Alps Summit Armaments",
         "type": ""
       },
       {
         "mission": "DCD Headquarters",
-        "drop": "Aegis",
+        "drop": "Hana-U Corporation",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Holsters"
+        "item": "Masks"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Shotguns"
+        "item": "MMRs"
+      },
+      {
+        "cache": "Schematic Caches",
+        "item": "Talent Schematics"
+      },
+      {
+        "cache": "Attribute Schematics",
+        "item": "Advanced Gear Schematic"
       }
     ]
   }
