@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-11",
-  "posted_at": "2026-12-11T10:50+01:00",
+  "posted_on": "2026-12-12",
+  "posted_at": "2026-12-12T10:22+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Stranded Tanker",
-        "drop": "Fenris Group AB",
+        "drop": "Belstone Armory",
         "type": ""
       },
       {
         "mission": "ViewPoint Museum",
-        "drop": "SMG",
+        "drop": "Breaking Point",
         "type": ""
       },
       {
         "mission": "Jefferson Trade Center",
-        "drop": "Marksman Rifle",
+        "drop": "Cavalier",
         "type": ""
       },
       {
         "mission": "Bank Headquarters",
-        "drop": "Field General",
+        "drop": "Rigger",
         "type": ""
       },
       {
         "mission": "DCD Headquarters",
-        "drop": "Gloves",
+        "drop": "Hotshot",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Holsters"
+        "item": "Backpacks"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "SMGs"
+        "item": "Assault Rifles"
       },
       {
         "cache": "Schematic Caches",
@@ -44,7 +44,7 @@
       },
       {
         "cache": "Attribute Schematics",
-        "item": "Advanced Weapon Schematic"
+        "item": "Advanced Gear Schematic"
       }
     ]
   }
