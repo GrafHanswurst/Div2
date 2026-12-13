@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-12",
-  "posted_at": "2026-12-12T10:22+01:00",
+  "posted_on": "2026-12-13",
+  "posted_at": "2026-12-13T10:45+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Stranded Tanker",
-        "drop": "Belstone Armory",
-        "type": ""
-      },
-      {
-        "mission": "ViewPoint Museum",
         "drop": "Breaking Point",
         "type": ""
       },
       {
+        "mission": "ViewPoint Museum",
+        "drop": "Skill Mods",
+        "type": ""
+      },
+      {
         "mission": "Jefferson Trade Center",
-        "drop": "Cavalier",
+        "drop": "Grupo Sombra S.A.",
         "type": ""
       },
       {
         "mission": "Bank Headquarters",
-        "drop": "Rigger",
+        "drop": "Alps Summit Armaments",
         "type": ""
       },
       {
         "mission": "DCD Headquarters",
-        "drop": "Hotshot",
+        "drop": "Field General",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Backpacks"
+        "item": "Masks"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Assault Rifles"
+        "item": "Rifles"
       },
       {
         "cache": "Schematic Caches",
