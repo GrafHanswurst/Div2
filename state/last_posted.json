@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-13",
-  "posted_at": "2026-12-13T10:45+01:00",
+  "posted_on": "2026-12-14",
+  "posted_at": "2026-12-14T11:24+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Stranded Tanker",
-        "drop": "Breaking Point",
+        "drop": "Measured Assembly",
         "type": ""
       },
       {
         "mission": "ViewPoint Museum",
-        "drop": "Skill Mods",
+        "drop": "Gila Guard",
         "type": ""
       },
       {
         "mission": "Jefferson Trade Center",
-        "drop": "Grupo Sombra S.A.",
+        "drop": "Hana-U Corporation",
         "type": ""
       },
       {
         "mission": "Bank Headquarters",
-        "drop": "Alps Summit Armaments",
+        "drop": "Badger Tuff",
         "type": ""
       },
       {
         "mission": "DCD Headquarters",
-        "drop": "Field General",
+        "drop": "Urban Lookout",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Masks"
+        "item": "Gloves"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Rifles"
+        "item": "Pistols"
       },
       {
         "cache": "Schematic Caches",
