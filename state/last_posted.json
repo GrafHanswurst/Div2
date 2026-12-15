@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-14",
-  "posted_at": "2026-12-14T11:24+01:00",
+  "posted_on": "2026-12-15",
+  "posted_at": "2026-12-15T10:58+01:00",
   "signature": {
     "missions": [
       {
-        "mission": "Stranded Tanker",
-        "drop": "Measured Assembly",
+        "mission": "Pathway Park",
+        "drop": "Grupo Sombra S.A.",
         "type": ""
       },
       {
-        "mission": "ViewPoint Museum",
-        "drop": "Gila Guard",
+        "mission": "Camp White Oak",
+        "drop": "Ortiz: Reficere",
+        "type": ""
+      },
+      {
+        "mission": "Grand Washington Hotel",
+        "drop": "Empress International",
         "type": ""
       },
       {
         "mission": "Jefferson Trade Center",
-        "drop": "Hana-U Corporation",
+        "drop": "Core Strength",
         "type": ""
       },
       {
-        "mission": "Bank Headquarters",
-        "drop": "Badger Tuff",
-        "type": ""
-      },
-      {
-        "mission": "DCD Headquarters",
-        "drop": "Urban Lookout",
+        "mission": "Federal Emergency Bunker",
+        "drop": "Backpack",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Gloves"
+        "item": "Holsters"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Pistols"
+        "item": "LMGs"
       },
       {
         "cache": "Schematic Caches",
