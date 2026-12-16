@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-15",
-  "posted_at": "2026-12-15T10:58+01:00",
+  "posted_on": "2026-12-16",
+  "posted_at": "2026-12-16T11:35+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Pathway Park",
-        "drop": "Grupo Sombra S.A.",
-        "type": ""
+        "drop": "Rigger",
+        "type": "Gear Set"
       },
       {
         "mission": "Camp White Oak",
-        "drop": "Ortiz: Reficere",
-        "type": ""
+        "drop": "Umbra Initiative",
+        "type": "Gear Set"
       },
       {
         "mission": "Grand Washington Hotel",
-        "drop": "Empress International",
-        "type": ""
+        "drop": "Sokolov Concern",
+        "type": "Brand Set"
       },
       {
         "mission": "Jefferson Trade Center",
-        "drop": "Core Strength",
-        "type": ""
+        "drop": "Measured Assembly",
+        "type": "Gear Set"
       },
       {
         "mission": "Federal Emergency Bunker",
-        "drop": "Backpack",
-        "type": ""
+        "drop": "Lengmo",
+        "type": "Brand Set"
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Holsters"
+        "item": "Backpacks"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "LMGs"
+        "item": "Pistols"
       },
       {
         "cache": "Schematic Caches",
@@ -44,7 +44,7 @@
       },
       {
         "cache": "Attribute Schematics",
-        "item": "Advanced Gear Schematic"
+        "item": "Advanced Weapon Schematic"
       }
     ]
   }
