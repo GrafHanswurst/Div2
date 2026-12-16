@@ -89,10 +89,6 @@ _NOISE = re.compile(
 _SET_TYPE = re.compile(r"^\(?\s*(brand set|gear set|exotic|named item|weapon|gear)\s*\)?$", re.I)
 
 
-# First cell of a row that is not an Escalation mission (a featured set etc.).
-_EXTRA_ROW = re.compile(r"^(gear set|brand set|exotic|named item|weapon|gear)$", re.I)
-
-
 def _rows(block: list[str]) -> list[list[str]]:
     """Split a section into rows.
 
@@ -132,6 +128,11 @@ def _clean_row(row: list[str]) -> tuple[str, str, str]:
     rest = cells[1:]
     kind = ""
     for c in list(rest):
+        m = re.fullmatch(r",?\s*show (gear set|brand set) details", c, re.I)
+        if m:
+            kind = m.group(1).title()
+            rest.remove(c)
+    for c in list(rest):
         m = _SET_TYPE.match(c)
         if m:
             kind = m.group(1).title()
@@ -151,16 +152,17 @@ def parse(raw_html: str) -> dict:
     missions_block = _section(lines, "Escalation Missions", ["Requisition Vendor"])
     vendor_block = _section(lines, "Requisition Vendor", ["Free from day one", "Help with the daily"])
 
-    missions, extras = [], []
-    for n, i, k in (_clean_row(r) for r in _rows(missions_block)):
-        if not (n and i):
-            continue
-        # Rows that are not a mission, e.g. "Gear Set | Rigger | Brand Set"
-        # (added by ProtoTrack in Dec 2026), are listed separately.
-        if _EXTRA_ROW.match(n):
-            extras.append({"label": n, "item": i, "type": k})
-        else:
-            missions.append({"mission": n, "drop": i, "type": k})
+    # Since 2026-12-16 the page carries hidden set-detail panels after the
+    # table ("Gear Set", "Rigger", "Core attribute: ...", ...). Cut them off.
+    cut = next((i for i, l in enumerate(missions_block) if l.lower().startswith("core attribute")), None)
+    if cut is not None:
+        missions_block = missions_block[:max(cut - 2, 0)]
+
+    missions = [
+        {"mission": n, "drop": i, "type": k}
+        for n, i, k in (_clean_row(r) for r in _rows(missions_block))
+        if n and i
+    ]
     caches = [
         {"cache": n, "item": i}
         for n, i, _ in (_clean_row(r) for r in _rows(vendor_block))
@@ -175,7 +177,6 @@ def parse(raw_html: str) -> dict:
         print("Page text, vendor section:", vendor_block)
     return {
         "missions": missions,
-        "extras": extras,
         "caches": caches,
         "week": week.group(1).strip() if week else "",
         "updated": updated.group(1).strip() if updated else "",
@@ -184,7 +185,7 @@ def parse(raw_html: str) -> dict:
 
 def signature(data: dict) -> dict:
     """The part that is compared with the previous post."""
-    return {"missions": data["missions"], "extras": data.get("extras", []), "caches": data["caches"]}
+    return {"missions": data["missions"], "caches": data["caches"]}
 
 
 def fetch() -> str:
@@ -204,15 +205,6 @@ def discord_payload(data: dict, today: str) -> dict:
         for m in data["missions"]
     ]
     fields = [{"name": "Missions & daily drops", "value": "\n".join(mission_lines)[:1024], "inline": False}]
-    if data.get("extras"):
-        fields.append({
-            "name": "Featured",
-            "value": "\n".join(
-                f"**{e['label']}**: {e['item']}" + (f" *({e['type']})*" if e["type"] else "")
-                for e in data["extras"]
-            )[:1024],
-            "inline": False,
-        })
     if data["caches"]:
         fields.append({
             "name": "Requisition vendor caches",
