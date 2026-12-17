@@ -1,38 +1,38 @@
 {
-  "posted_on": "2026-12-16",
-  "posted_at": "2026-12-16T11:35+01:00",
+  "posted_on": "2026-12-17",
+  "posted_at": "2026-12-17T10:31+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Pathway Park",
-        "drop": "Rigger",
+        "drop": "Tipping Scales",
         "type": "Gear Set"
       },
       {
         "mission": "Camp White Oak",
-        "drop": "Umbra Initiative",
+        "drop": "Hard Wired",
         "type": "Gear Set"
       },
       {
         "mission": "Grand Washington Hotel",
+        "drop": "Pistol",
+        "type": ""
+      },
+      {
+        "mission": "Jefferson Trade Center",
         "drop": "Sokolov Concern",
         "type": "Brand Set"
       },
       {
-        "mission": "Jefferson Trade Center",
-        "drop": "Measured Assembly",
-        "type": "Gear Set"
-      },
-      {
         "mission": "Federal Emergency Bunker",
-        "drop": "Lengmo",
+        "drop": "Electrique",
         "type": "Brand Set"
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Backpacks"
+        "item": "Chest Pieces"
       },
       {
         "cache": "Prototype Weapon Cache",
@@ -44,7 +44,7 @@
       },
       {
         "cache": "Attribute Schematics",
-        "item": "Advanced Weapon Schematic"
+        "item": "Advanced Gear Schematic"
       }
     ]
   }
