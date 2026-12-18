@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Post The Division 2 Escalation missions and daily drops to Discord.
 
-Runs from GitHub Actions every 15 minutes during a window. It:
-  1. does nothing before START_HOUR (Berlin time) or once today's post is done,
+Runs from GitHub Actions a few times a day. One run is enough: it
+  1. stops at once if today's post is done, else waits until START_HOUR (Berlin time),
   2. reads the ProtoTrack Target Loot page,
   3. compares missions / drops / caches with the last posted data,
-  4. posts to the Discord webhook if they changed, and saves the new state.
+  4. posts to the Discord webhook if they changed and saves the new state,
+     otherwise checks again every 15 minutes until GIVE_UP_HOUR ends.
 
 Only the Python standard library is used, so the workflow needs no installs.
 """
@@ -17,6 +18,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 from datetime import datetime
 from html.parser import HTMLParser
@@ -29,6 +31,8 @@ START_HOUR = 10   # first check, Berlin time (your request)
 GIVE_UP_HOUR = 16  # last check before giving up for the day (a guess, adjust freely)
 STATE_FILE = Path(__file__).parent / "state" / "last_posted.json"
 EXPECTED_MISSIONS = 5
+CHECK_EVERY = 15 * 60       # seconds between checks inside one run
+MAX_RUNTIME = 5 * 3600 + 40 * 60  # stay under GitHub's 6 h job limit
 
 
 # ---------------------------------------------------------------- scraping
@@ -248,53 +252,97 @@ def set_output(key: str, value: str) -> None:
             fh.write(f"{key}={value}\n")
 
 
-def main() -> int:
-    force = os.environ.get("FORCE", "").lower() == "true"
-    dry_run = os.environ.get("DRY_RUN", "").lower() == "true"
-    now = datetime.now(TZ)
-    today = now.strftime("%Y-%m-%d")
-    state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {}
-
-    if not force:
-        if state.get("posted_on") == today:
-            print(f"Already posted today ({today}). Nothing to do.")
-            return 0
-        if not (START_HOUR <= now.hour <= GIVE_UP_HOUR):
-            print(f"{now:%H:%M} Berlin is outside {START_HOUR}:00-{GIVE_UP_HOUR}:59. Nothing to do.")
-            return 0
-
+def check_once(now: datetime, state: dict, force: bool, dry_run: bool) -> str:
+    """One look at ProtoTrack. Returns "done", "retry" or "error"."""
     data = parse(fetch())
     print(json.dumps(data, indent=2, ensure_ascii=False))
 
     if len(data["missions"]) != EXPECTED_MISSIONS:
         print(f"::error::Expected {EXPECTED_MISSIONS} missions, parsed {len(data['missions'])}. "
               "The page layout may have changed.")
-        return 1
+        return "error"
 
     if not force and signature(data) == state.get("signature"):
-        print("Data is the same as the last post. Will check again in 15 minutes.")
-        if now.hour == GIVE_UP_HOUR and now.minute >= 45:
-            print("::warning::Giving up for today: the data never changed.")
-        return 0
+        print(f"{now:%H:%M} Berlin: data is the same as the last post.")
+        return "retry"
 
     payload = discord_payload(data, now.strftime("%a %d %b %Y"))
     if dry_run:
         print("DRY RUN, would post:\n" + json.dumps(payload, indent=2, ensure_ascii=False))
-        return 0
+        return "done"
 
     webhook = os.environ.get("DISCORD_WEBHOOK_URL")
     if not webhook:
         print("::error::The DISCORD_WEBHOOK_URL secret is not set.")
-        return 1
+        return "error"
     post(webhook, payload)
     print("Posted to Discord.")
 
     STATE_FILE.parent.mkdir(exist_ok=True)
     STATE_FILE.write_text(json.dumps(
-        {"posted_on": today, "posted_at": now.isoformat(timespec="minutes"), "signature": signature(data)},
+        {"posted_on": now.strftime("%Y-%m-%d"), "posted_at": now.isoformat(timespec="minutes"),
+         "signature": signature(data)},
         indent=2, ensure_ascii=False) + "\n")
     set_output("state_changed", "true")
-    return 0
+    return "done"
+
+
+def main() -> int:
+    """Keep checking inside this one run until today's post is done.
+
+    GitHub drops many scheduled runs (on 2026-12-18 only one of 32 started), so a
+    run that starts must not rely on later runs to retry: it waits for START_HOUR,
+    then checks every CHECK_EVERY seconds until it posts, the day's window ends,
+    or the run nears GitHub's job time limit (a later scheduled run takes over).
+    """
+    force = os.environ.get("FORCE", "").lower() == "true"
+    dry_run = os.environ.get("DRY_RUN", "").lower() == "true"
+    state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {}
+    started = time.monotonic()
+
+    if force or dry_run:  # manual runs: one look, no waiting
+        try:
+            return 0 if check_once(datetime.now(TZ), state, force, dry_run) != "error" else 1
+        except Exception as exc:  # noqa: BLE001
+            print(f"::error::{exc}")
+            return 1
+
+    last_error = None
+    while True:
+        now = datetime.now(TZ)
+        today = now.strftime("%Y-%m-%d")
+        if state.get("posted_on") == today:
+            print(f"Already posted today ({today}). Nothing to do.")
+            return 0
+        if now.hour > GIVE_UP_HOUR:
+            if last_error:
+                print(f"::error::Giving up for today. Last error: {last_error}")
+                return 1
+            print(f"::warning::{now:%H:%M} Berlin: giving up for today, the data never changed.")
+            return 0
+
+        start = now.replace(hour=START_HOUR, minute=0, second=0, microsecond=0)
+        if now < start:
+            wait = (start - now).total_seconds()
+            print(f"{now:%H:%M} Berlin: waiting until {START_HOUR}:00 to start checking.")
+        else:
+            try:
+                result = check_once(now, state, force, dry_run)
+            except Exception as exc:  # noqa: BLE001  (network trouble: try again later)
+                result, last_error = "retry", exc
+                print(f"::warning::{exc}")
+            if result == "done":
+                return 0
+            if result == "error":
+                return 1
+            wait = CHECK_EVERY
+
+        if time.monotonic() - started + wait > MAX_RUNTIME:
+            print("Near the job time limit; the next scheduled run will continue.")
+            return 0
+        print(f"Checking again in {wait / 60:.0f} minutes.")
+        sys.stdout.flush()
+        time.sleep(wait)
 
 
 if __name__ == "__main__":
