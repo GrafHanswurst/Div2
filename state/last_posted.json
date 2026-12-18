@@ -1,31 +1,31 @@
 {
-  "posted_on": "2026-12-17",
-  "posted_at": "2026-12-17T10:31+01:00",
+  "posted_on": "2026-12-18",
+  "posted_at": "2026-12-18T15:31+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Pathway Park",
+        "drop": "Habsburg Guard",
+        "type": "Brand Set"
+      },
+      {
+        "mission": "Camp White Oak",
         "drop": "Tipping Scales",
         "type": "Gear Set"
       },
       {
-        "mission": "Camp White Oak",
-        "drop": "Hard Wired",
-        "type": "Gear Set"
-      },
-      {
         "mission": "Grand Washington Hotel",
-        "drop": "Pistol",
-        "type": ""
+        "drop": "Richter & Kaiser GmbH",
+        "type": "Brand Set"
       },
       {
         "mission": "Jefferson Trade Center",
-        "drop": "Sokolov Concern",
+        "drop": "Golan Gear Ltd",
         "type": "Brand Set"
       },
       {
         "mission": "Federal Emergency Bunker",
-        "drop": "Electrique",
+        "drop": "Legatus S.p.A.",
         "type": "Brand Set"
       }
     ],
@@ -44,7 +44,7 @@
       },
       {
         "cache": "Attribute Schematics",
-        "item": "Advanced Gear Schematic"
+        "item": "Advanced Weapon Schematic"
       }
     ]
   }
