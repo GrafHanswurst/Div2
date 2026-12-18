@@ -2,11 +2,11 @@ name: Escalation daily post
 
 on:
   schedule:
-    # GitHub cron is UTC. Every 15 min (at :07/:22/:37/:52, off the busy quarter-hours) from 08:07 to 15:52 UTC covers
-    # 10:00-16:59 Berlin in summer (CEST) and 09:00-16:45 in winter (CET).
-    # escalation.py itself skips anything before 10:00 Berlin, so the start
-    # time is right all year without editing this file.
-    - cron: "7,22,37,52 8-15 * * *"
+    # GitHub cron is UTC. GitHub drops many scheduled runs, so each run that does
+    # start keeps checking by itself (waits for 10:00 Berlin, then every 15 min until
+    # it posts or 16:59 Berlin). The extra triggers are only backups: while one run is
+    # working, later ones wait in the queue and stop at once if it already posted.
+    - cron: "7,37 7-14 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -28,9 +28,13 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 360   # the script stops itself after 5 h 40 min
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Latest main, not the commit at trigger time: a queued run must see
+          # the state file an earlier run just committed, or it would post twice.
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v6
         with:

@@ -8,11 +8,14 @@ which volunteers fill in a few minutes after the 08:00 UTC reset.
 
 ## How it works
 
-- GitHub Actions runs `escalation.py` every 15 minutes (cron `7,22,37,52 8-15 * * *`, UTC; off the busy quarter-hours, because GitHub skips or delays many runs at :00/:15/:30/:45).
-- The script does nothing before **10:00 Berlin time**, so the start time is right in summer and winter.
-- It reads the page and compares missions, drops and caches with the last post
+- GitHub Actions starts `escalation.py` twice an hour (cron `7,37 7-14 * * *`, UTC). GitHub
+  silently drops many scheduled runs, so **one run that starts is enough**: it waits until
+  **10:00 Berlin time**, then checks every 15 minutes inside the same run.
+- Each check reads the page and compares missions, drops and caches with the last post
   (`state/last_posted.json`). If they changed, it posts and commits the new state.
-  If not, the next run 15 minutes later checks again.
+- The other scheduled runs are backups. While one run is working they wait in the queue
+  (GitHub cancels the extra queued ones, which is harmless) and stop at once if today's
+  post is done.
 - After one post per day it stops. If nothing changed by **16:59 Berlin** it gives up
   for the day (change `GIVE_UP_HOUR` in `escalation.py`).
 - If the page layout changes and the script can't find 5 missions, the run fails and
