@@ -1,50 +1,58 @@
 {
-  "posted_on": "2026-12-18",
-  "posted_at": "2026-12-18T15:31+01:00",
+  "posted_on": "2026-12-19",
+  "posted_at": "2026-12-19T22:14+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Pathway Park",
-        "drop": "Habsburg Guard",
-        "type": "Brand Set"
-      },
-      {
-        "mission": "Camp White Oak",
-        "drop": "Tipping Scales",
+        "drop": "Future Initiative",
         "type": "Gear Set"
       },
       {
+        "mission": "Camp White Oak",
+        "drop": "Rifle",
+        "type": ""
+      },
+      {
         "mission": "Grand Washington Hotel",
-        "drop": "Richter & Kaiser GmbH",
+        "drop": "Legatus S.p.A.",
         "type": "Brand Set"
       },
       {
         "mission": "Jefferson Trade Center",
-        "drop": "Golan Gear Ltd",
-        "type": "Brand Set"
+        "drop": "Breaking Point",
+        "type": "Gear Set"
       },
       {
         "mission": "Federal Emergency Bunker",
-        "drop": "Legatus S.p.A.",
-        "type": "Brand Set"
+        "drop": "Assault Rifle",
+        "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Chest Pieces"
+        "item": "Kneepads"
       },
       {
         "cache": "Prototype Weapon Cache",
         "item": "Pistols"
       },
       {
-        "cache": "Schematic Caches",
-        "item": "Talent Schematics"
+        "cache": "Weapon Talent Schematics",
+        "item": "General Weapon Talent Schematic"
       },
       {
-        "cache": "Attribute Schematics",
-        "item": "Advanced Weapon Schematic"
+        "cache": "Gear Talent Schematics",
+        "item": "Backpack Talent Schematic"
+      },
+      {
+        "cache": "Advanced Schematics",
+        "item": "Advanced Gear Schematic"
+      },
+      {
+        "cache": "Experimental Schematics",
+        "item": "Experimental Group B Schematic"
       }
     ]
   }
