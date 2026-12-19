@@ -87,7 +87,7 @@ _ROW_END = re.compile(r"(\bago\b|^yesterday$|^today$|^never$|^new$)", re.I)
 # Header / filler lines inside the table that are not data.
 _NOISE = re.compile(
     r"^(missions?|target loot|loot history|appearances?|last seen|\d+ missions?|"
-    r"\d+ selected|daily cache rotation|cache|item)$",
+    r"\d+ selected|daily cache rotation|cache|item|contents)$",
     re.I,
 )
 _SET_TYPE = re.compile(r"^\(?\s*(brand set|gear set|exotic|named item|weapon|gear)\s*\)?$", re.I)
@@ -107,7 +107,8 @@ def _rows(block: list[str]) -> list[list[str]]:
             current, after_label = [], False
             continue
         if re.fullmatch(r"last seen:?", line, re.I):
-            after_label = True
+            # With no cells yet it is the table's column header, not a row label.
+            after_label = bool(current)
             continue
         if _NOISE.match(line):
             continue
@@ -153,8 +154,17 @@ def parse(raw_html: str) -> dict:
     lines = page_lines(raw_html)
     full = "\n".join(lines)
 
+    # Until 2026-12-18 the table had an "Escalation Missions" heading. Since
+    # 2026-12-19 it starts with a bare "Missions" column header instead.
     missions_block = _section(lines, "Escalation Missions", ["Requisition Vendor"])
-    vendor_block = _section(lines, "Requisition Vendor", ["Free from day one", "Help with the daily"])
+    if not missions_block:
+        begin = next((i for i, l in enumerate(lines) if l.lower() == "missions"), None)
+        if begin is not None:
+            missions_block = _section(lines[begin:], "Missions", ["Requisition Vendor"])
+    # The hidden set-detail panels and the "History since ..." note follow the
+    # vendor table since 2026-12-19, so stop there too.
+    vendor_block = _section(lines, "Requisition Vendor",
+                            ["History since", "Core attribute", "Free from day one", "Help with the daily"])
 
     # Since 2026-12-16 the page carries hidden set-detail panels after the
     # table ("Gear Set", "Rigger", "Core attribute: ...", ...). Cut them off.
@@ -174,8 +184,10 @@ def parse(raw_html: str) -> dict:
     ]
 
     # "Rotation week" may be followed by "24 Nov", "–", "30 Nov 2026" as separate nodes.
-    week = re.search(r"Rotation week\s*(.+?\d{4})", " ".join(lines))
-    updated = re.search(r"Last updated\s*(.+)", full)
+    # Since 2026-12-19: "Weekly Escalation Rotation", "15", "–", "21 Dec 2026"
+    # and "Updated", "08:01 UTC" as separate lines.
+    week = re.search(r"(?:Rotation week|Weekly Escalation Rotation)\s*(.+?\d{4})", " ".join(lines))
+    updated = re.search(r"(?:Last updated|^Updated$)\s*(.+)", full, re.M)
     if os.environ.get("DRY_RUN", "").lower() == "true":
         print("Page text, missions section:", missions_block)
         print("Page text, vendor section:", vendor_block)
@@ -318,7 +330,11 @@ def main() -> int:
             if last_error:
                 print(f"::error::Giving up for today. Last error: {last_error}")
                 return 1
-            print(f"::warning::{now:%H:%M} Berlin: giving up for today, the data never changed.")
+            if time.monotonic() - started < 60:
+                print(f"::warning::{now:%H:%M} Berlin: GitHub started this run after the "
+                      f"{GIVE_UP_HOUR + 1}:00 cutoff, so nothing was checked today.")
+            else:
+                print(f"::warning::{now:%H:%M} Berlin: giving up for today, the data never changed.")
             return 0
 
         start = now.replace(hour=START_HOUR, minute=0, second=0, microsecond=0)
