@@ -17,6 +17,10 @@ on:
         description: "Ignore the time window and the 'same as last post' check"
         type: boolean
         default: false
+      single_check:
+        description: "Check once and stop (used by the outside scheduler)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # to commit state/last_posted.json
@@ -46,6 +50,7 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
           FORCE: ${{ inputs.force || 'false' }}
+          SINGLE_CHECK: ${{ inputs.single_check || 'false' }}
         run: python escalation.py
 
       - name: Save state
