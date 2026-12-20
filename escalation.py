@@ -309,6 +309,9 @@ def main() -> int:
     """
     force = os.environ.get("FORCE", "").lower() == "true"
     dry_run = os.environ.get("DRY_RUN", "").lower() == "true"
+    # Set by the outside scheduler (cron-job.org), which calls every 15 minutes itself:
+    # look once and stop instead of waiting inside the run.
+    single = os.environ.get("SINGLE_CHECK", "").lower() == "true"
     state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {}
     started = time.monotonic()
 
@@ -353,6 +356,9 @@ def main() -> int:
                 return 1
             wait = CHECK_EVERY
 
+        if single:
+            print("Single check: stopping now; the outside scheduler calls again in 15 minutes.")
+            return 0
         if time.monotonic() - started + wait > MAX_RUNTIME:
             print("Near the job time limit; the next scheduled run will continue.")
             return 0
