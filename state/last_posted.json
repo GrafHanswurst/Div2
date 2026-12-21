@@ -1,46 +1,46 @@
 {
-  "posted_on": "2026-12-20",
-  "posted_at": "2026-12-20T12:13+01:00",
+  "posted_on": "2026-12-21",
+  "posted_at": "2026-12-21T10:01+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Pathway Park",
-        "drop": "Concentrated Company",
+        "drop": "Aegis",
         "type": "Gear Set"
       },
       {
         "mission": "Camp White Oak",
-        "drop": "Hunters Fury",
+        "drop": "Eclipse Protocol",
         "type": "Gear Set"
       },
       {
         "mission": "Grand Washington Hotel",
-        "drop": "Lengmo",
+        "drop": "Wyvern Wear",
         "type": "Brand Set"
       },
       {
         "mission": "Jefferson Trade Center",
-        "drop": "Unit Alloys",
+        "drop": "Belstone Armory",
         "type": "Brand Set"
       },
       {
         "mission": "Federal Emergency Bunker",
-        "drop": "Kneepad",
-        "type": ""
+        "drop": "Measured Assembly",
+        "type": "Gear Set"
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Chest Pieces"
+        "item": "Masks"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Shotguns"
+        "item": "Assault Rifles"
       },
       {
         "cache": "Weapon Talent Schematics",
-        "item": "Marksman Rifle Talent Schematic"
+        "item": "Rifle Talent Schematic"
       },
       {
         "cache": "Gear Talent Schematics",
@@ -48,7 +48,7 @@
       },
       {
         "cache": "Advanced Schematics",
-        "item": "Advanced Weapon Schematic"
+        "item": "Advanced Gear Schematic"
       },
       {
         "cache": "Experimental Schematics",
