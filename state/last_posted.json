@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-21",
-  "posted_at": "2026-12-21T10:01+01:00",
+  "posted_on": "2026-12-22",
+  "posted_at": "2026-12-22T10:01+01:00",
   "signature": {
     "missions": [
       {
-        "mission": "Pathway Park",
-        "drop": "Aegis",
-        "type": "Gear Set"
-      },
-      {
-        "mission": "Camp White Oak",
-        "drop": "Eclipse Protocol",
-        "type": "Gear Set"
-      },
-      {
-        "mission": "Grand Washington Hotel",
-        "drop": "Wyvern Wear",
+        "mission": "Liberty Island",
+        "drop": "China Light Industries",
         "type": "Brand Set"
       },
       {
-        "mission": "Jefferson Trade Center",
-        "drop": "Belstone Armory",
+        "mission": "Potomac Event Center",
+        "drop": "Mask",
+        "type": ""
+      },
+      {
+        "mission": "American History Museum",
+        "drop": "Douglas & Harding",
         "type": "Brand Set"
       },
       {
-        "mission": "Federal Emergency Bunker",
-        "drop": "Measured Assembly",
+        "mission": "Jefferson Plaza",
+        "drop": "True Patriot",
         "type": "Gear Set"
+      },
+      {
+        "mission": "Air & Space Museum",
+        "drop": "Golan Gear Ltd",
+        "type": "Brand Set"
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Masks"
+        "item": "Kneepads"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Assault Rifles"
+        "item": "SMGs"
       },
       {
         "cache": "Weapon Talent Schematics",
@@ -48,7 +48,7 @@
       },
       {
         "cache": "Advanced Schematics",
-        "item": "Advanced Gear Schematic"
+        "item": "Advanced Weapon Schematic"
       },
       {
         "cache": "Experimental Schematics",
