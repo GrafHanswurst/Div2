@@ -1,50 +1,50 @@
 {
-  "posted_on": "2026-12-22",
-  "posted_at": "2026-12-22T10:01+01:00",
+  "posted_on": "2026-12-23",
+  "posted_at": "2026-12-23T10:00+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Liberty Island",
-        "drop": "China Light Industries",
-        "type": "Brand Set"
-      },
-      {
-        "mission": "Potomac Event Center",
-        "drop": "Mask",
+        "drop": "Gear Mods",
         "type": ""
       },
       {
-        "mission": "American History Museum",
-        "drop": "Douglas & Harding",
+        "mission": "Potomac Event Center",
+        "drop": "Brazos de Arcabuz",
         "type": "Brand Set"
       },
       {
-        "mission": "Jefferson Plaza",
-        "drop": "True Patriot",
+        "mission": "American History Museum",
+        "drop": "Aegis",
         "type": "Gear Set"
       },
       {
+        "mission": "Jefferson Plaza",
+        "drop": "Unit Alloys",
+        "type": "Brand Set"
+      },
+      {
         "mission": "Air & Space Museum",
-        "drop": "Golan Gear Ltd",
+        "drop": "Sokolov Concern",
         "type": "Brand Set"
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Kneepads"
+        "item": "Chest Pieces"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "SMGs"
+        "item": "Rifles"
       },
       {
         "cache": "Weapon Talent Schematics",
-        "item": "Rifle Talent Schematic"
+        "item": "Submachine Gun Talent Schematic"
       },
       {
         "cache": "Gear Talent Schematics",
-        "item": "Backpack Talent Schematic"
+        "item": "Body Armor Talent Schematic"
       },
       {
         "cache": "Advanced Schematics",
