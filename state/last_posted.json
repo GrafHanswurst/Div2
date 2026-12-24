@@ -1,32 +1,32 @@
 {
-  "posted_on": "2026-12-23",
-  "posted_at": "2026-12-23T10:00+01:00",
+  "posted_on": "2026-12-24",
+  "posted_at": "2026-12-24T10:01+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Liberty Island",
-        "drop": "Gear Mods",
-        "type": ""
+        "drop": "Rigger",
+        "type": "Gear Set"
       },
       {
         "mission": "Potomac Event Center",
-        "drop": "Brazos de Arcabuz",
+        "drop": "Habsburg Guard",
         "type": "Brand Set"
       },
       {
         "mission": "American History Museum",
-        "drop": "Aegis",
-        "type": "Gear Set"
+        "drop": "Sokolov Concern",
+        "type": "Brand Set"
       },
       {
         "mission": "Jefferson Plaza",
-        "drop": "Unit Alloys",
-        "type": "Brand Set"
+        "drop": "Gloves",
+        "type": ""
       },
       {
         "mission": "Air & Space Museum",
-        "drop": "Sokolov Concern",
-        "type": "Brand Set"
+        "drop": "Aces & Eights",
+        "type": "Gear Set"
       }
     ],
     "caches": [
@@ -36,19 +36,19 @@
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Rifles"
+        "item": "Shotguns"
       },
       {
         "cache": "Weapon Talent Schematics",
-        "item": "Submachine Gun Talent Schematic"
+        "item": "Marksman Rifle Talent Schematic"
       },
       {
         "cache": "Gear Talent Schematics",
-        "item": "Body Armor Talent Schematic"
+        "item": "Backpack Talent Schematic"
       },
       {
         "cache": "Advanced Schematics",
-        "item": "Advanced Weapon Schematic"
+        "item": "Advanced Gear Schematic"
       },
       {
         "cache": "Experimental Schematics",
