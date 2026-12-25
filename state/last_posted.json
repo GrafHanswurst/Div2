@@ -1,38 +1,38 @@
 {
-  "posted_on": "2026-12-24",
-  "posted_at": "2026-12-24T10:01+01:00",
+  "posted_on": "2026-12-25",
+  "posted_at": "2026-12-25T10:01+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Liberty Island",
-        "drop": "Rigger",
+        "drop": "Concentrated Company",
         "type": "Gear Set"
       },
       {
         "mission": "Potomac Event Center",
-        "drop": "Habsburg Guard",
-        "type": "Brand Set"
+        "drop": "Core Strength",
+        "type": "Gear Set"
       },
       {
         "mission": "American History Museum",
-        "drop": "Sokolov Concern",
+        "drop": "Uzina Getica",
         "type": "Brand Set"
       },
       {
         "mission": "Jefferson Plaza",
-        "drop": "Gloves",
-        "type": ""
+        "drop": "Lengmo",
+        "type": "Brand Set"
       },
       {
         "mission": "Air & Space Museum",
-        "drop": "Aces & Eights",
+        "drop": "Heartbreaker",
         "type": "Gear Set"
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Chest Pieces"
+        "item": "Kneepads"
       },
       {
         "cache": "Prototype Weapon Cache",
@@ -40,7 +40,7 @@
       },
       {
         "cache": "Weapon Talent Schematics",
-        "item": "Marksman Rifle Talent Schematic"
+        "item": "Submachine Gun Talent Schematic"
       },
       {
         "cache": "Gear Talent Schematics",
@@ -52,7 +52,7 @@
       },
       {
         "cache": "Experimental Schematics",
-        "item": "Experimental Group B Schematic"
+        "item": "Experimental Group A Schematic"
       }
     ]
   }
