@@ -1,46 +1,46 @@
 {
-  "posted_on": "2026-12-25",
-  "posted_at": "2026-12-25T10:01+01:00",
+  "posted_on": "2026-12-26",
+  "posted_at": "2026-12-26T10:00+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Liberty Island",
-        "drop": "Concentrated Company",
-        "type": "Gear Set"
+        "drop": "Airaldi Holdings",
+        "type": "Brand Set"
       },
       {
         "mission": "Potomac Event Center",
-        "drop": "Core Strength",
-        "type": "Gear Set"
+        "drop": "Badger Tuff",
+        "type": "Brand Set"
       },
       {
         "mission": "American History Museum",
-        "drop": "Uzina Getica",
+        "drop": "Richter & Kaiser GmbH",
         "type": "Brand Set"
       },
       {
         "mission": "Jefferson Plaza",
-        "drop": "Lengmo",
-        "type": "Brand Set"
+        "drop": "Gear Mods",
+        "type": ""
       },
       {
         "mission": "Air & Space Museum",
-        "drop": "Heartbreaker",
+        "drop": "Core Strength",
         "type": "Gear Set"
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Kneepads"
+        "item": "Masks"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Shotguns"
+        "item": "Rifles"
       },
       {
         "cache": "Weapon Talent Schematics",
-        "item": "Submachine Gun Talent Schematic"
+        "item": "Rifle Talent Schematic"
       },
       {
         "cache": "Gear Talent Schematics",
@@ -48,7 +48,7 @@
       },
       {
         "cache": "Advanced Schematics",
-        "item": "Advanced Gear Schematic"
+        "item": "Advanced Weapon Schematic"
       },
       {
         "cache": "Experimental Schematics",
