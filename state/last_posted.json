@@ -1,32 +1,32 @@
 {
-  "posted_on": "2026-12-26",
-  "posted_at": "2026-12-26T10:00+01:00",
+  "posted_on": "2026-12-27",
+  "posted_at": "2026-12-27T10:00+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Liberty Island",
-        "drop": "Airaldi Holdings",
+        "drop": "Wyvern Wear",
         "type": "Brand Set"
       },
       {
         "mission": "Potomac Event Center",
-        "drop": "Badger Tuff",
-        "type": "Brand Set"
-      },
-      {
-        "mission": "American History Museum",
-        "drop": "Richter & Kaiser GmbH",
-        "type": "Brand Set"
-      },
-      {
-        "mission": "Jefferson Plaza",
-        "drop": "Gear Mods",
+        "drop": "Pistol",
         "type": ""
       },
       {
-        "mission": "Air & Space Museum",
-        "drop": "Core Strength",
+        "mission": "American History Museum",
+        "drop": "Breaking Point",
         "type": "Gear Set"
+      },
+      {
+        "mission": "Jefferson Plaza",
+        "drop": "Lengmo",
+        "type": "Brand Set"
+      },
+      {
+        "mission": "Air & Space Museum",
+        "drop": "Legatus S.p.A.",
+        "type": "Brand Set"
       }
     ],
     "caches": [
@@ -36,7 +36,7 @@
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Rifles"
+        "item": "LMGs"
       },
       {
         "cache": "Weapon Talent Schematics",
@@ -44,15 +44,15 @@
       },
       {
         "cache": "Gear Talent Schematics",
-        "item": "Backpack Talent Schematic"
+        "item": "Body Armor Talent Schematic"
       },
       {
         "cache": "Advanced Schematics",
-        "item": "Advanced Weapon Schematic"
+        "item": "Advanced Gear Schematic"
       },
       {
         "cache": "Experimental Schematics",
-        "item": "Experimental Group A Schematic"
+        "item": "Experimental Group B Schematic"
       }
     ]
   }
