@@ -1,42 +1,42 @@
 {
-  "posted_on": "2026-12-27",
-  "posted_at": "2026-12-27T10:00+01:00",
+  "posted_on": "2026-12-28",
+  "posted_at": "2026-12-28T10:00+01:00",
   "signature": {
     "missions": [
       {
         "mission": "Liberty Island",
-        "drop": "Wyvern Wear",
-        "type": "Brand Set"
-      },
-      {
-        "mission": "Potomac Event Center",
-        "drop": "Pistol",
+        "drop": "Backpack",
         "type": ""
       },
       {
-        "mission": "American History Museum",
-        "drop": "Breaking Point",
+        "mission": "Potomac Event Center",
+        "drop": "Heartbreaker",
         "type": "Gear Set"
       },
       {
+        "mission": "American History Museum",
+        "drop": "Mask",
+        "type": ""
+      },
+      {
         "mission": "Jefferson Plaza",
-        "drop": "Lengmo",
-        "type": "Brand Set"
+        "drop": "Strikers Battlegear",
+        "type": "Gear Set"
       },
       {
         "mission": "Air & Space Museum",
-        "drop": "Legatus S.p.A.",
+        "drop": "Empress International",
         "type": "Brand Set"
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Masks"
+        "item": "Holsters"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "LMGs"
+        "item": "Shotguns"
       },
       {
         "cache": "Weapon Talent Schematics",
@@ -44,7 +44,7 @@
       },
       {
         "cache": "Gear Talent Schematics",
-        "item": "Body Armor Talent Schematic"
+        "item": "Backpack Talent Schematic"
       },
       {
         "cache": "Advanced Schematics",
@@ -52,7 +52,7 @@
       },
       {
         "cache": "Experimental Schematics",
-        "item": "Experimental Group B Schematic"
+        "item": "Experimental Group A Schematic"
       }
     ]
   }
