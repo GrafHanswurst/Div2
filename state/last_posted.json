@@ -1,32 +1,32 @@
 {
-  "posted_on": "2026-12-28",
-  "posted_at": "2026-12-28T10:00+01:00",
+  "posted_on": "2026-12-29",
+  "posted_at": "2026-12-29T10:01+01:00",
   "signature": {
     "missions": [
       {
-        "mission": "Liberty Island",
-        "drop": "Backpack",
-        "type": ""
-      },
-      {
-        "mission": "Potomac Event Center",
-        "drop": "Heartbreaker",
-        "type": "Gear Set"
-      },
-      {
-        "mission": "American History Museum",
+        "mission": "The Pentagon",
         "drop": "Mask",
         "type": ""
       },
       {
-        "mission": "Jefferson Plaza",
-        "drop": "Strikers Battlegear",
+        "mission": "DARPA Research Labs",
+        "drop": "Ember Engine",
         "type": "Gear Set"
       },
       {
-        "mission": "Air & Space Museum",
-        "drop": "Empress International",
+        "mission": "District Union Arena",
+        "drop": "Sokolov Concern",
         "type": "Brand Set"
+      },
+      {
+        "mission": "Roosevelt Island",
+        "drop": "Gila Guard",
+        "type": "Brand Set"
+      },
+      {
+        "mission": "Space Administration HQ",
+        "drop": "Body Armor",
+        "type": ""
       }
     ],
     "caches": [
@@ -36,15 +36,15 @@
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Shotguns"
+        "item": "Assault Rifles"
       },
       {
         "cache": "Weapon Talent Schematics",
-        "item": "Rifle Talent Schematic"
+        "item": "Pistol Talent Schematic"
       },
       {
         "cache": "Gear Talent Schematics",
-        "item": "Backpack Talent Schematic"
+        "item": "Body Armor Talent Schematic"
       },
       {
         "cache": "Advanced Schematics",
@@ -52,7 +52,7 @@
       },
       {
         "cache": "Experimental Schematics",
-        "item": "Experimental Group A Schematic"
+        "item": "Experimental Group B Schematic"
       }
     ]
   }
