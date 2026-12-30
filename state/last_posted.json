@@ -1,46 +1,46 @@
 {
-  "posted_on": "2026-12-29",
-  "posted_at": "2026-12-29T10:01+01:00",
+  "posted_on": "2026-12-30",
+  "posted_at": "2026-12-30T10:00+01:00",
   "signature": {
     "missions": [
       {
         "mission": "The Pentagon",
-        "drop": "Mask",
-        "type": ""
-      },
-      {
-        "mission": "DARPA Research Labs",
-        "drop": "Ember Engine",
-        "type": "Gear Set"
-      },
-      {
-        "mission": "District Union Arena",
-        "drop": "Sokolov Concern",
+        "drop": "Douglas & Harding",
         "type": "Brand Set"
       },
       {
+        "mission": "DARPA Research Labs",
+        "drop": "Royal Works",
+        "type": "Brand Set"
+      },
+      {
+        "mission": "District Union Arena",
+        "drop": "Hotshot",
+        "type": "Gear Set"
+      },
+      {
         "mission": "Roosevelt Island",
-        "drop": "Gila Guard",
+        "drop": "Brazos de Arcabuz",
         "type": "Brand Set"
       },
       {
         "mission": "Space Administration HQ",
-        "drop": "Body Armor",
-        "type": ""
+        "drop": "Palisade Steelworks",
+        "type": "Brand Set"
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Holsters"
+        "item": "Masks"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Assault Rifles"
+        "item": "Pistols"
       },
       {
         "cache": "Weapon Talent Schematics",
-        "item": "Pistol Talent Schematic"
+        "item": "Rifle Talent Schematic"
       },
       {
         "cache": "Gear Talent Schematics",
@@ -48,7 +48,7 @@
       },
       {
         "cache": "Advanced Schematics",
-        "item": "Advanced Gear Schematic"
+        "item": "Advanced Weapon Schematic"
       },
       {
         "cache": "Experimental Schematics",
