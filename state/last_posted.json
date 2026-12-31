@@ -1,31 +1,31 @@
 {
-  "posted_on": "2026-12-30",
-  "posted_at": "2026-12-30T10:00+01:00",
+  "posted_on": "2026-12-31",
+  "posted_at": "2026-12-31T10:00+01:00",
   "signature": {
     "missions": [
       {
         "mission": "The Pentagon",
-        "drop": "Douglas & Harding",
+        "drop": "Gila Guard",
         "type": "Brand Set"
       },
       {
         "mission": "DARPA Research Labs",
-        "drop": "Royal Works",
+        "drop": "Electrique",
         "type": "Brand Set"
       },
       {
         "mission": "District Union Arena",
-        "drop": "Hotshot",
-        "type": "Gear Set"
-      },
-      {
-        "mission": "Roosevelt Island",
-        "drop": "Brazos de Arcabuz",
+        "drop": "China Light Industries",
         "type": "Brand Set"
       },
       {
+        "mission": "Roosevelt Island",
+        "drop": "Marksman Rifle",
+        "type": ""
+      },
+      {
         "mission": "Space Administration HQ",
-        "drop": "Palisade Steelworks",
+        "drop": "Walker, Harris & Co",
         "type": "Brand Set"
       }
     ],
@@ -40,7 +40,7 @@
       },
       {
         "cache": "Weapon Talent Schematics",
-        "item": "Rifle Talent Schematic"
+        "item": "Light Machine Gun Talent Schematic"
       },
       {
         "cache": "Gear Talent Schematics",
@@ -48,7 +48,7 @@
       },
       {
         "cache": "Advanced Schematics",
-        "item": "Advanced Weapon Schematic"
+        "item": "Advanced Gear Schematic"
       },
       {
         "cache": "Experimental Schematics",
