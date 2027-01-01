@@ -1,46 +1,46 @@
 {
-  "posted_on": "2026-12-31",
-  "posted_at": "2026-12-31T10:00+01:00",
+  "posted_on": "2027-01-01",
+  "posted_at": "2027-01-01T10:00+01:00",
   "signature": {
     "missions": [
       {
         "mission": "The Pentagon",
-        "drop": "Gila Guard",
+        "drop": "Hana-U Corporation",
         "type": "Brand Set"
       },
       {
         "mission": "DARPA Research Labs",
-        "drop": "Electrique",
+        "drop": "Brazos de Arcabuz",
         "type": "Brand Set"
       },
       {
         "mission": "District Union Arena",
-        "drop": "China Light Industries",
-        "type": "Brand Set"
+        "drop": "Ongoing Directive",
+        "type": "Gear Set"
       },
       {
         "mission": "Roosevelt Island",
-        "drop": "Marksman Rifle",
-        "type": ""
+        "drop": "Aces & Eights",
+        "type": "Gear Set"
       },
       {
         "mission": "Space Administration HQ",
-        "drop": "Walker, Harris & Co",
-        "type": "Brand Set"
+        "drop": "Gear Mods",
+        "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Masks"
+        "item": "Chest Pieces"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Pistols"
+        "item": "Assault Rifles"
       },
       {
         "cache": "Weapon Talent Schematics",
-        "item": "Light Machine Gun Talent Schematic"
+        "item": "Rifle Talent Schematic"
       },
       {
         "cache": "Gear Talent Schematics",
@@ -52,7 +52,7 @@
       },
       {
         "cache": "Experimental Schematics",
-        "item": "Experimental Group B Schematic"
+        "item": "Experimental Group A Schematic"
       }
     ]
   }
