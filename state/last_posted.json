@@ -1,46 +1,46 @@
 {
-  "posted_on": "2027-01-01",
-  "posted_at": "2027-01-01T10:00+01:00",
+  "posted_on": "2027-01-02",
+  "posted_at": "2027-01-02T10:00+01:00",
   "signature": {
     "missions": [
       {
         "mission": "The Pentagon",
-        "drop": "Hana-U Corporation",
-        "type": "Brand Set"
+        "drop": "Gear Mods",
+        "type": ""
       },
       {
         "mission": "DARPA Research Labs",
-        "drop": "Brazos de Arcabuz",
+        "drop": "Palisade Steelworks",
         "type": "Brand Set"
       },
       {
         "mission": "District Union Arena",
-        "drop": "Ongoing Directive",
-        "type": "Gear Set"
+        "drop": "Badger Tuff",
+        "type": "Brand Set"
       },
       {
         "mission": "Roosevelt Island",
-        "drop": "Aces & Eights",
-        "type": "Gear Set"
+        "drop": "Wyvern Wear",
+        "type": "Brand Set"
       },
       {
         "mission": "Space Administration HQ",
-        "drop": "Gear Mods",
+        "drop": "Rifle",
         "type": ""
       }
     ],
     "caches": [
       {
         "cache": "Prototype Gear Cache",
-        "item": "Chest Pieces"
+        "item": "Backpacks"
       },
       {
         "cache": "Prototype Weapon Cache",
-        "item": "Assault Rifles"
+        "item": "Rifles"
       },
       {
         "cache": "Weapon Talent Schematics",
-        "item": "Rifle Talent Schematic"
+        "item": "General Weapon Talent Schematic"
       },
       {
         "cache": "Gear Talent Schematics",
@@ -48,7 +48,7 @@
       },
       {
         "cache": "Advanced Schematics",
-        "item": "Advanced Gear Schematic"
+        "item": "Advanced Weapon Schematic"
       },
       {
         "cache": "Experimental Schematics",
